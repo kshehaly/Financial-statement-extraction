@@ -1,0 +1,46 @@
+# Ignore config file with sensitive information
+config.txt
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output files
+outputs/
+*.html
+financial_analysis_*.html
+*.xlsx
+!CGC.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.zip
+*.log
+*.tmp
+
+# Test files (if any)
+test_*.py
+*_test.py
+
+# Backup files
+Files - Copy/
+*~
